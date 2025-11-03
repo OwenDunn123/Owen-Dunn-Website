@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Jane Doe – About</title>
+  <link rel="stylesheet" href="styles.css" />
+  <script defer src="scripts.js"></script>
+</head>
+<body>
+  <header class="site-header">
+    <a class="logo" href="index.html">JaneDoe</a>
+    <nav class="main-nav" id="mainNav">
+      <a href="index.html">Home</a>
+      <a href="about.html" class="active">About Me</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+    <button class="menu-toggle" aria-label="Toggle menu" onclick="toggleMenu()">☰</button>
+  </header>
+
+  <main class="container">
+    <section class="about">
+      <div class="about-grid">
+        <img class="about-photo" src="https://picsum.photos/500/600?random=401" alt="Portrait or campus photo" />
+        <div>
+          <h1>About Me</h1>
+          <p>
+            Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed blandit, nisl non
+            lacinia malesuada, nibh dui suscipit tellus, id faucibus elit lacus a purus.
+          </p>
+          <div class="grid-2">
+            <article class="card">
+              <h3>Experience</h3>
+              <ul>
+                <li>Hospitality & events</li>
+                <li>Finance & marketing coursework</li>
+                <li>Club leadership</li>
+              </ul>
+            </article>
+            <article class="card">
+              <h3>Technologies</h3>
+              <ul>
+                <li>Excel • R • Python</li>
+                <li>Canva • HTML/CSS/JS</li>
+                <li>Presentation design</li>
+              </ul>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="container">
+      <h2 class="section-title">More Photos</h2>
+      <div class="grid-3">
+        <img src="https://picsum.photos/500/350?random=402" alt="Photo A" />
+        <img src="https://picsum.photos/500/350?random=403" alt="Photo B" />
+        <img src="https://picsum.photos/500/350?random=404" alt="Photo C" />
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>© <span id="year"></span> Jane Doe • All rights reserved.</p>
+  </footer>
+</body>
+</html>

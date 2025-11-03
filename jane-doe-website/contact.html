@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Jane Doe – Contact</title>
+  <link rel="stylesheet" href="styles.css" />
+  <script defer src="scripts.js"></script>
+</head>
+<body>
+  <header class="site-header">
+    <a class="logo" href="index.html">JaneDoe</a>
+    <nav class="main-nav" id="mainNav">
+      <a href="index.html">Home</a>
+      <a href="about.html">About Me</a>
+      <a href="contact.html" class="active">Contact</a>
+    </nav>
+    <button class="menu-toggle" aria-label="Toggle menu" onclick="toggleMenu()">☰</button>
+  </header>
+
+  <main class="container">
+    <section class="contact">
+      <h1>Get in Touch</h1>
+      <p>Fill out the form or reach me via the links below.</p>
+
+      <form class="contact-form" onsubmit="submitForm(event)">
+        <label>
+          Name
+          <input type="text" name="name" required />
+        </label>
+        <label>
+          Email
+          <input type="email" name="email" required />
+        </label>
+        <label>
+          Message
+          <textarea name="message" rows="5" required></textarea>
+        </label>
+        <button class="btn" type="submit">Send</button>
+        <p id="formStatus" class="status" aria-live="polite"></p>
+      </form>
+
+      <div class="map-wrap" style="margin-top:24px;">
+        <iframe
+          title="Map of Wolfville, NS"
+          src="https://www.google.com/maps?q=Wolfville%2C%20NS&output=embed"
+          loading="lazy"
+          referrerpolicy="no-referrer-when-downgrade"
+          allowfullscreen
+        ></iframe>
+      </div>
+
+      <div class="socials">
+        <a href="#">Email</a>
+        <a href="#">LinkedIn</a>
+        <a href="#">GitHub/Portfolio</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>© <span id="year"></span> Jane Doe • All rights reserved.</p>
+  </footer>
+</body>
+</html>

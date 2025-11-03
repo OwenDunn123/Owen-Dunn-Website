@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Jane Doe – Home</title>
+  <link rel="stylesheet" href="styles.css" />
+  <script defer src="scripts.js"></script>
+  <meta name="description" content="Jane Doe – student, builder, and problem-solver.">
+</head>
+<body>
+  <header class="site-header">
+    <a class="logo" href="index.html">JaneDoe</a>
+    <nav class="main-nav" id="mainNav">
+      <a href="index.html" class="active">Home</a>
+      <a href="about.html">About Me</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+    <button class="menu-toggle" aria-label="Toggle menu" onclick="toggleMenu()">☰</button>
+  </header>
+
+  <main>
+    <section class="hero">
+      <img src="https://picsum.photos/1600/800?grayscale&random=101" alt="Hero banner" class="hero-img" />
+      <div class="hero-text">
+        <h1>Hello, I'm Jane Doe</h1>
+        <p>Student • Builder • Problem‑solver</p>
+        <a class="btn" href="about.html">Learn more</a>
+      </div>
+    </section>
+
+    <section class="features container">
+      <h2 class="section-title">What I Do</h2>
+      <div class="grid-3">
+        <article class="card">
+          <h3>Projects</h3>
+          <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Integer non magna quis lorem vehicula.</p>
+        </article>
+        <article class="card">
+          <h3>Skills</h3>
+          <p>Excel • R • Python • Canva • HTML • CSS • JS</p>
+        </article>
+        <article class="card">
+          <h3>Goals</h3>
+          <p>Internships, research collaborations, and building practical tools that help people.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="slideshow container">
+      <h2 class="section-title">Highlights</h2>
+      <div class="slideshow-frame">
+        <button class="slide-btn prev" aria-label="Previous" onclick="prevSlide()">‹</button>
+        <img id="slideImage" src="https://picsum.photos/1200/600?random=201" alt="Slideshow image" />
+        <button class="slide-btn next" aria-label="Next" onclick="nextSlide()">›</button>
+      </div>
+      <p class="caption" id="slideCaption">Project snapshots and campus life.</p>
+    </section>
+
+    <section class="gallery container">
+      <h2 class="section-title">Gallery</h2>
+      <div class="grid-4">
+        <img src="https://picsum.photos/400/300?random=301" alt="Gallery image 1" />
+        <img src="https://picsum.photos/400/300?random=302" alt="Gallery image 2" />
+        <img src="https://picsum.photos/400/300?random=303" alt="Gallery image 3" />
+        <img src="https://picsum.photos/400/300?random=304" alt="Gallery image 4" />
+        <img src="https://picsum.photos/400/300?random=305" alt="Gallery image 5" />
+        <img src="https://picsum.photos/400/300?random=306" alt="Gallery image 6" />
+        <img src="https://picsum.photos/400/300?random=307" alt="Gallery image 7" />
+        <img src="https://picsum.photos/400/300?random=308" alt="Gallery image 8" />
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>© <span id="year"></span> Jane Doe • All rights reserved.</p>
+  </footer>
+</body>
+</html>
